@@ -1,0 +1,5 @@
+{
+  "name": "Spotify Profile VS",
+  "description": "Compara gustos musicales con amigos usando Spotify API.",
+  "requestFramePermissions": []
+}
